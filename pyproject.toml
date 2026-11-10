@@ -1,6 +1,7 @@
 # SPDX-FileCopyrightText: 2015-2026 CERN.
 # SPDX-FileCopyrightText: 2022-2026 Graz University of Technology.
 # SPDX-FileCopyrightText: 2026 TU Wien.
+# SPDX-FileCopyrightText: 2026 KTH Royal Institute of Technology.
 # SPDX-License-Identifier: MIT
 
 [project]
@@ -59,9 +60,8 @@ build-backend = "hatchling.build"
 [tool.babel]
 [tool.babel.compile_catalog]
 directory = "invenio_records_ui/translations/"
-use_fuzzy = true
-
 [tool.babel.extract_messages]
+project = "invenio-records-ui"
 copyright_holder = "CERN"
 msgid_bugs_address = "info@inveniosoftware.org"
 mapping_file = "pyproject.toml"
